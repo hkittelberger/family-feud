@@ -1,7 +1,17 @@
 import { init } from "@instantdb/react";
 
+// export const db = init({
+//   appId: "42ec3864-a70e-482b-9fae-fbce94d18936",
+// });
+
+// const APP_ID = import.meta.env.VITE_INSTANT_APP_ID;
+
+// if (!APP_ID) {
+//   throw new Error("VITE environment variable is not defined");
+// }
+
 export const db = init({
-  appId: "42ec3864-a70e-482b-9fae-fbce94d18936",
+  appId: "f9533253-2b8e-4a64-bed0-c48605f34432",
 });
 
 export const room = db.room("default_room");
