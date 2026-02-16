@@ -1,99 +1,115 @@
 export const QUESTIONS = [
   {
     id: "skill",
-    question: "Name a skill people would lie about on their resume",
+    question: "Name something you did on the snow day",
     answers: [
       {
-        answer: "Programming language",
-        points: 16,
+        answer: "Sledding",
+        points: 18,
       },
       {
-        answer: "Language",
+        answer: "Slept",
         points: 10,
       },
       {
-        answer: "Excel",
+        answer: "Schoolwork",
+        points: 8,
+      },
+      {
+        answer: "Chilled inside",
         points: 7,
       },
       {
-        answer: "Communication skills",
-        points: 4,
+        answer: "Ate Food",
+        points: 6,
       },
     ],
   },
 
   {
     id: "easy_a",
-    question: "Name a class subject people would take for an easy “A”",
+    question: "Name a major you could beat in a fight",
     answers: [
       {
-        answer: "Psychology",
-        points: 9,
+        answer: "CS",
+        points: 12,
       },
       {
-        answer: "Singing",
-        points: 8,
+        answer: "Psych",
+        points: 6,
+      },
+      {
+        answer: "Econ",
+        points: 6,
       },
       {
         answer: "Art",
+        points: 6,
+      },
+      {
+        answer: "English",
+        points: 6,
+      },
+      {
+        answer: "Bio",
         points: 5,
-      },
-      {
-        answer: "PE",
-        points: 4,
-      },
-      {
-        answer: "Communication",
-        points: 4,
       },
     ],
   },
 
   {
     id: "lie",
-    question: "Name something you would lie to your parents about in college",
+    question: "Name a professor you want to see outside of class",
     answers: [
       {
-        answer: "Drugs + Alcohol",
-        points: 13,
+        answer: "Milod Kazerounian",
+        points: 17,
       },
       {
-        answer: "Sleep",
-        points: 10,
+        answer: "Megan Monroe",
+        points: 8,
       },
       {
-        answer: "Grades",
-        points: 6,
+        answer: "Ming Chow",
+        points: 8,
       },
       {
-        answer: "Friends/Relationships",
-        points: 3,
+        answer: "Richard Townsend",
+        points: 7,
       },
       {
-        answer: "Skipping class",
-        points: 2,
+        answer: "Elyse Cornwall",
+        points: 7,
+      },
+      {
+        answer: "Shark Meldon",
+        points: 7,
       },
     ],
   },
 
   {
     id: "building_hate",
-    question: "Name a Tufts building people hate",
+    question: "Name an overrated place in Davis Square",
     answers: [
       {
-        answer: "574",
+        answer: "Diesel Cafe",
         points: 8,
       },
       {
-        answer: "Sci Tech",
-        points: 7,
+        answer: "Chipotle",
+        points: 6,
       },
       {
-        answer: "Tisch",
-        points: 7,
+        answer: "Gong Cha",
+        points: 5,
       },
       {
-        answer: "Braker",
+        answer: "JP Licks",
+        points: 4,
+      },
+      {
+        answer: "Boston Burger Company (BBC)",
         points: 4,
       },
     ],
@@ -101,27 +117,30 @@ export const QUESTIONS = [
 
   {
     id: "roommate",
-    question:
-      "Name something that would be annoying for your roommate to forget to do",
+    question: "Name a CS class that should be deleted",
     answers: [
       {
-        answer: "Dishes",
-        points: 12,
+        answer: "CS40",
+        points: 10,
       },
       {
-        answer: "Clean",
-        points: 9,
+        answer: "CS10",
+        points: 10,
       },
       {
-        answer: "Take out trash",
-        points: 4,
+        answer: "CS105",
+        points: 8,
       },
       {
-        answer: "Shower",
-        points: 4,
+        answer: "CS170",
+        points: 8,
       },
       {
-        answer: "Lock door",
+        answer: "CS20",
+        points: 7,
+      },
+      {
+        answer: "CS160",
         points: 4,
       },
     ],
